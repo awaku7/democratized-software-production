@@ -16,9 +16,11 @@ The first essay treated the side of systems and organizations, and the second th
 
 Because the cost of building has fallen, the supply of software has grown greatly. But the cost of verifying has not fallen. The first essay argued that this cost remains with builders and organizations. In fact it has one more destination: users. The more choices there are, the more the verifying that choosing requires becomes the user's burden.
 
-A larger supply is a good thing in itself. The problem is that the clues for choosing have not kept up with the growth of supply. This essay considers how those clues are made.
+A larger supply is a good thing in itself. The problem is that the clues for choosing have not kept up with the growth of supply. This essay considers how those clues are made. To state the conclusion first: the goal is not to make everything trustworthy, but to widen the range in which trust is unnecessary. Section 6 returns to this.
 
 ## 2. What is happening on the users' side
+
+Picture one scene. You are looking for a free tool to use at work. Ten or twenty artifacts serve the same purpose; every screen is polished, every description well written, every rating four stars or more. Which of them can be trusted with important data cannot be told from appearance. Who built them cannot be told either. This is now the user's everyday situation.
 
 - **Too many choices** — Several artifacts serve the same purpose, and the differences are invisible. The cost of searching has moved to the user.
 - **Appearance reveals nothing** — Screens and text can be polished impressively by AI. A polished appearance used to be a signal of care in the making; now it says almost nothing.
@@ -30,12 +32,12 @@ Economics has a classic for this state. In 1970, Akerlof showed that in a market
 
 ## 3. What can and cannot ground trust
 
-What, then, grounds trust? The clues organize well when thought of as signals. As Spence showed in 1973, a signal is reliable when it is costly to fake. A signal that costs nothing can be produced by anyone, and grounds nothing.
+What, then, grounds trust? The clues organize well when thought of as signals. As Spence showed in 1973, a signal is reliable when it is costly to fake. In other words, only evidence that the genuine can produce naturally, and the fake only with difficulty, counts as evidence. A signal that costs nothing can be produced by anyone, and grounds nothing.
 
 Weak grounds:
 
 - A polished appearance, sales copy, prompt and courteous replies alone. These are now cheap to produce.
-- Star counts and review counts. The cost of manipulating them is falling.
+- Star counts and review counts. A hundred five-star reviews can now be bought.
 - Popularity measured in downloads alone. It can be manufactured at the start.
 
 Stronger grounds:
@@ -52,7 +54,7 @@ While the mechanisms are being built, there are things individual users can do.
 
 - **Check the source** — Obtain things from their official place. Check that a similar name is not a different artifact.
 - **Look at the authority requested** — Is the authority demanded large compared with the purpose? A tool that wants contacts, photos, and everything else has, in that alone, given a reason for suspicion.
-- **Try small** — First try a thing far from important data. Do not connect it to production data at once.
+- **Try small** — First try a thing far from important data: a photo-organizing tool on a few copied photos, not the whole library. Do not connect it to production data at once.
 - **Look at the builder** — Who built it, and are they continuing it? Read the history of updates and responses.
 - **Prepare an exit** — Can the data be taken out? Can you move to something else? Before trusting, check where you would go if betrayed.
 
@@ -72,7 +74,7 @@ Individual discipline is not enough. Society needs mechanisms too.
 
 The goal must not be mistaken. The goal is not to make all software trustworthy. That would cost too much, and most of it cannot be verified anyway.
 
-The goal is to widen the range in which trust is unnecessary. Keep authority small. Separate important data from the rest. Keep the form such that moving away is always possible. Then trust is needed only for the small remainder, and the costs of reputation and verification can be concentrated there.
+The goal is to widen the range in which trust is unnecessary. Keep authority small (editing one photo needs no access to contacts). Separate important data from the rest. Keep the form such that moving away is always possible. Then trust is needed only for the small remainder, and the costs of reputation and verification can be concentrated there.
 
 Place trust in people, and route verification to mechanisms. Separating trusting from verifying is the design task on society's side.
 

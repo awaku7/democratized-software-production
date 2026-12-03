@@ -157,6 +157,6 @@ AIで作られた成果物の中には、作った本人にも中身を説明で
 ## 参考文献
 
 - Conway, M. E. "How Do Committees Invent?" Datamation, April 1968. 著者サイトに全文: https://www.melconway.com/research/committees.html （組織の構造が、その組織の作るシステムの構造に映るという指摘。本書のサイロ化の議論の土台。）
-- Brooks, F. P. The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley, 1975. ISBN 0-201-00650-2.（人を増やしても生産は比例して増えないことなど、ソフトウェア生産の費用構造についての古典。）
+- Brooks, F. P. The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley, 1975. ISBN 0-201-00650-2（人を増やしても生産は比例して増えないことなど、ソフトウェア生産の費用構造についての古典。）
 - Cunningham, W. "The WyCash Portfolio Management System". Addendum to the Proceedings of OOPSLA '92, pp. 29-30, 1992. doi:10.1145/157709.157715. 著者サイトに全文: https://c2.com/doc/oopsla92.html （借金の比喩で技術的な負債を論じた初期の文献。なお「技術的負債」という言葉自体はこの報告には出てこない。本書の「運用の負債」の考え方に対応する。）
-- Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". Communications of the ACM, 15(12), pp. 1053-1058, 1972. doi:10.1145/361598.361623.（システムを分ける基準についての古典。本書の「境目だけをそろえる」の考え方の土台。）
+- Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". Communications of the ACM, 15(12), pp. 1053-1058, 1972. doi:10.1145/361598.361623（システムを分ける基準についての古典。本書の「境目だけをそろえる」の考え方の土台。）

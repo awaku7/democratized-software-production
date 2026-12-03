@@ -52,11 +52,11 @@ Second, using the existing thing remains expensive: applications for use, permis
 
 Third, AI itself prefers generation to reuse. Asked for help, today's AI tends to answer with newly written code rather than by pointing to an existing component. The nature of the tool pushes reinvention forward.
 
-Reinvention is not always wrong. Learning, fitting a narrow purpose, and the case where the existing wheel is genuinely poor are legitimate reasons. The problem is reinvention that happens as a default, without examination of the reasons, and whose result then remains in production use. A wheel may appear to turn round, yet differ where load is applied, at edge conditions, and in safety. The judgment to see that difference does not grow from building experience alone.
+Reinvention is not always wrong. Learning, fitting a narrow purpose, and the case where the existing wheel is genuinely poor are legitimate reasons. The problem is reinvention that happens as a default, without examination of the reasons, and whose result then remains in production use. A wheel may look round and turn, yet differ where load is applied, at edge conditions, and in safety. The judgment to see that difference does not grow from building experience alone.
 
 ### 3.3 Artifacts No One Can Repair
 
-Among AI-built artifacts are some whose contents even their creators cannot explain. When the creator moves or leaves, the artifact loses the person who could repair it. While it runs, the problem is invisible; it becomes apparent only when it breaks, that no one can fix it. The person who paid the cost of building has not necessarily prepared a way to pay the cost of continuing. Every new artifact is one more candidate for this kind of abandonment.
+Among AI-built artifacts are some whose contents even their creators cannot explain. When the creator moves or leaves, the artifact loses the person who could repair it. While it runs, the problem is invisible; only when it breaks does it become apparent that no one can fix it. The person who paid the cost of building has not necessarily prepared a way to pay the cost of continuing. Every new artifact is one more candidate for this kind of abandonment.
 
 ### 3.4 Unpaid Protection Costs
 

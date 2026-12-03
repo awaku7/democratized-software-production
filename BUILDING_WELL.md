@@ -3,7 +3,7 @@
 
 - Author: H. Ukawa (UAG Project)
 - Status: Position paper, v0.1, published for discussion (December 3, 2026)
-- This English text is the authoritative version. A Japanese translation is available as `BUILDING_WELL.ja.md`.
+- This English text is the authoritative version. A Japanese translation is available as `BUILDING_WELL.ja.md`. Japanese version: [https://awaku7.github.io/democratized-software-production/building-well/ja/](https://awaku7.github.io/democratized-software-production/building-well/ja/)
 - Companion essay: "Software Production When Everyone Can Build" (the first essay) [https://awaku7.github.io/democratized-software-production/paper/](https://awaku7.github.io/democratized-software-production/paper/) — the first essay treats the side of systems and organizations; this one treats the side of the people who build.
 - A third essay, "Choosing and Trusting Software When Everyone Can Build," treats the side of users and society: [https://awaku7.github.io/democratized-software-production/choosing-and-trusting/](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/)
 

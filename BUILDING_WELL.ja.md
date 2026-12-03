@@ -3,7 +3,7 @@
 
 - 著者: H. Ukawa（UAG Project）
 - 文書状態: 論考 v0.1、議論のため公開（2026-12-03）
-- 本書は日本語版である。英語版 `BUILDING_WELL.md` と内容に相違がある場合は英語版を正とする。
+- 本書は日本語版である。英語版 `BUILDING_WELL.md` と内容に相違がある場合は英語版を正とする。英語版: [https://awaku7.github.io/democratized-software-production/building-well/](https://awaku7.github.io/democratized-software-production/building-well/)
 - 関連する論考: 「作れる人が増えた時代のソフトウェア生産」（第1論考） [https://awaku7.github.io/democratized-software-production/paper/ja/](https://awaku7.github.io/democratized-software-production/paper/ja/) — 第1論考が仕組みと組織の側を扱ったのに対し、本書は作る人の側を扱う。
 - 第3論考「選ぶことと信じること」は、使う側と社会の側を扱う: [https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/)
 

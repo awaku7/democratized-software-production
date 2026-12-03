@@ -3,7 +3,7 @@
 
 - Author: H. Ukawa (UAG Project)
 - Status: Position paper, v0.1, published for discussion (December 3, 2026)
-- This English text is the authoritative version. A Japanese translation is available as `CHOOSING_TRUST.ja.md`.
+- This English text is the authoritative version. A Japanese translation is available as `CHOOSING_TRUST.ja.md`. Japanese version: [https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/)
 - Companion essays: "Software Production When Everyone Can Build" (the first essay) [https://awaku7.github.io/democratized-software-production/paper/](https://awaku7.github.io/democratized-software-production/paper/) and "What New Builders Need to Build Well" (the second essay) [https://awaku7.github.io/democratized-software-production/building-well/](https://awaku7.github.io/democratized-software-production/building-well/) — the first essay treats the side of systems and organizations, the second the side of the people who build. This essay treats the side of users and society.
 
 ## Abstract

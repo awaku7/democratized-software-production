@@ -23,7 +23,7 @@ A larger supply is a good thing in itself. The problem is that the clues for cho
 Picture one scene. You are looking for a free tool to use at work. Ten or twenty artifacts serve the same purpose; every screen is polished, every description well written, every rating four stars or more. Which of them can be trusted with important data cannot be told from appearance. Who built them cannot be told either. This is now the user's everyday situation.
 
 - **Too many choices** — Several artifacts serve the same purpose, and the differences are invisible. The cost of searching has moved to the user.
-- **Appearance reveals nothing** — Screens and text can be polished impressively by AI. A polished appearance used to be a signal of care in the making; now it says almost nothing.
+- **Appearance reveals nothing** — Screens and text can be polished impressively by AI. A polished appearance used to be evidence of care in the making; now it says almost nothing.
 - **The builder is invisible** — It is often unclear who built a thing and who answers for it. Most independent developers of the second essay are well-intentioned, but from the user's side, a well-intentioned individual and someone hiding their identity look the same.
 - **Malicious artifacts mix in** — Imitations of well-known names, tools that demand excessive authority, tools that extract data. As supply grows, so does their number.
 - **Ratings cannot be relied on** — Stars and reviews can be manipulated. Volume is ceasing to prove quality.
@@ -66,7 +66,7 @@ Individual discipline is not enough. Society needs mechanisms too.
 
 - **Places of registration** — Places where built work is registered and its owner can be found. They become what users trace back to.
 - **Reputation mechanisms** — Mechanisms in which the evaluations of those who used a thing accumulate in a form resistant to manipulation. Reputation becomes, for the author, an asset that is hard to throw away, and, for the user, a ground.
-- **Externalized verification** — Users cannot verify everything themselves. Checking, auditing, and certification divide the work of verifying among specialized bearers. Store review is one such mechanism, but review is an entrance check only, not a guarantee.
+- **Sharing the work of verifying** — Users cannot verify everything themselves. Checking, auditing, and certification divide the work of verifying among specialized bearers. Store review is one such mechanism, but review is an entrance check only, not a guarantee.
 - **The ability to leave** — Standardized boundaries that let data and users move together to another artifact. Shared-schema efforts such as Standard.site are examples. Being able to leave substitutes for trust: if betrayal costs little because exit is possible, less trust is needed.
 - **Responses to malice** — Reporting, removal from publication, and pursuit of responsibility must be possible. Raising the cost of malicious artifacts protects the whole market.
 
@@ -80,7 +80,11 @@ Place trust in people, and route verification to mechanisms. Separating trusting
 
 ## 7. Limits
 
-Reputation mechanisms have a problem of coldness toward new builders. Having no history is not proof of badness, yet the absence of grounds looks like the opposite of grounds. How society receives the independent developers of the second essay depends on the design of reputation mechanisms. Verification also has a cost, and this essay does not decide who bears it — users, the operators of places, or builders. The balance between increasing the grounds for trust and not narrowing the freedom to build can only be resolved the way the first essay resolved it: by stages — freedom at the prototype stage, conditions at the stage where use widens.
+Reputation mechanisms have a problem of coldness toward new builders. Having no history is not proof of badness, yet the absence of grounds looks like the opposite of grounds. How society receives the independent developers of the second essay depends on the design of reputation mechanisms.
+
+Verification also has a cost, and this essay does not decide who bears it — users, the operators of places, or builders.
+
+The balance between increasing the grounds for trust and not narrowing the freedom to build can only be resolved the way the first essay resolved it: by stages — freedom at the prototype stage, conditions at the stage where use widens.
 
 ## 8. Conclusion
 

@@ -88,6 +88,12 @@ So what independent developers need differs somewhat from what organizational bu
 - **A habit of publishing small and receiving reactions** — Users' voices become part of review. Releasing early is also how work gets found.
 - **A way to stop, and a way to leave things behind** — Against the day the work can no longer continue, leave the code and the reasons in a form someone can take over. An individual's work becomes an "artifact that cannot be fixed" the moment its author walks away. How it is left behind is part of building it well.
 
+Ties, however, do not come from belonging alone. Making an account and watching is not borrowing eyes. What creates ties is putting the process outside: not only finished work, but the judgments and failures along the way; looking at others' work and responding to it; asking small favors and being asked. Only with that reciprocity do ties begin to work. Choose a place not by how many people are in it, but by whether responses come back.
+
+Mechanisms that let individuals publish without being closed in are also appearing. An example is Standard.site: on AT Protocol (the foundation under Bluesky), it gives long-form publications a shared shape for their metadata only, leaving content formats to each platform. Its aims are to make discovery and indexing easier, and to let content and audience move together when a writer changes hosts. No single platform controls the standard; it spreads by adoption. It is a piece of social infrastructure for publishing tied to one's own domain rather than locked into a platform — the same idea as the first essay's "standardize only the boundaries."
+
+There is also the barrier of language. When the place widens beyond one's own country, English stands in the way, and it cannot be wholly avoided. But its height depends on the use. For reading, and for being found, it has become much lower, thanks to translation and to mechanisms, like schemas, that do not depend on language. For discussion and consultation — the reciprocating part — a barrier remains in the fine turns of phrase. The practical shape is two layers: build the reciprocity in places that use your own language, and put out what you publish — the work itself and a short summary — in a form that also reaches in English. In the developer world, short and precise English, and code and working artifacts as a common language, make the difference smaller.
+
 ## 7. How to use AI
 
 Using AI only as something that builds for you wastes it. For building well, there are other uses.
@@ -122,4 +128,5 @@ AI can help with all of them — not only by building, but by teaching, reviewin
 
 - Naur, P. "Programming as Theory Building". Microprocessing and Microprogramming, 15, pp. 253-261, 1985. doi:10.1016/0165-6074(85)90032-8. (The argument that the product of programming is not code but the understanding in its author's mind; the basis of Section 2.)
 - Brooks, F. P. The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley, 1975. ISBN 0-201-00650-2. (The classic showing that the difficulty of software development lies mostly outside the writing of it.)
+- Standard.site. "One schema. Every platform." https://standard.site/ (Shared lexicons for long-form publishing on AT Protocol; the example in Section 6.)
 - Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". Communications of the ACM, 15(12), pp. 1053-1058, 1972. doi:10.1145/361598.361623. (The classic on decomposition criteria and what should be hidden; a basis for this essay's thinking about boundaries.)

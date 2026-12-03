@@ -4,7 +4,7 @@
 - Author: H. Ukawa (UAG Project)
 - Status: Position paper, v0.1, published for discussion (December 3, 2026)
 - This English text is the authoritative version. A Japanese translation is available as `BUILDING_WELL.ja.md`.
-- Companion essay: "Software Production When Everyone Can Build" (the first essay) https://awaku7.github.io/democratized-software-production/paper/ — the first essay treats the side of systems and organizations; this one treats the side of the people who build.
+- Companion essay: "Software Production When Everyone Can Build" (the first essay) [https://awaku7.github.io/democratized-software-production/paper/](https://awaku7.github.io/democratized-software-production/paper/) — the first essay treats the side of systems and organizations; this one treats the side of the people who build.
 
 ## Abstract
 
@@ -126,7 +126,7 @@ AI can help with all of them — not only by building, but by teaching, reviewin
 
 ## References
 
-- Naur, P. "Programming as Theory Building". Microprocessing and Microprogramming, 15, pp. 253-261, 1985. doi:10.1016/0165-6074(85)90032-8. (The argument that the product of programming is not code but the understanding in its author's mind; the basis of Section 2.)
-- Brooks, F. P. The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley, 1975. ISBN 0-201-00650-2. (The classic showing that the difficulty of software development lies mostly outside the writing of it.)
-- Standard.site. "One schema. Every platform." https://standard.site/ (Shared lexicons for long-form publishing on AT Protocol; the example in Section 6.)
-- Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". Communications of the ACM, 15(12), pp. 1053-1058, 1972. doi:10.1145/361598.361623. (The classic on decomposition criteria and what should be hidden; a basis for this essay's thinking about boundaries.)
+- Naur, P. "Programming as Theory Building". Microprocessing and Microprogramming, 15, pp. 253-261, 1985. doi:[10.1016/0165-6074(85)90032-8](https://doi.org/10.1016/0165-6074(85)90032-8). (The argument that the product of programming is not code but the understanding in its author's mind; the basis of Section 2.)
+- Brooks, F. P. The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley, 1975. ISBN [0-201-00650-2](https://openlibrary.org/isbn/0201006502). (The classic showing that the difficulty of software development lies mostly outside the writing of it.)
+- Standard.site. "One schema. Every platform." [https://standard.site/](https://standard.site/) (Shared lexicons for long-form publishing on AT Protocol; the example in Section 6.)
+- Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". Communications of the ACM, 15(12), pp. 1053-1058, 1972. doi:[10.1145/361598.361623](https://doi.org/10.1145/361598.361623). (The classic on decomposition criteria and what should be hidden; a basis for this essay's thinking about boundaries.)

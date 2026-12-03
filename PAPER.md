@@ -4,7 +4,7 @@
 - Author: H. Ukawa (UAG Project)
 - Status: Position paper v0.1, published for discussion (2026-12-03)
 - This is the English text. A Japanese version is available as `PAPER.ja.md`; in case of divergence, this English text prevails.
-- Companion essay: "What New Builders Need to Build Well" (the second essay) https://awaku7.github.io/democratized-software-production/building-well/ — this paper treats the side of systems and organizations; the companion treats the side of the people who build.
+- Companion essay: "What New Builders Need to Build Well" (the second essay) [https://awaku7.github.io/democratized-software-production/building-well/](https://awaku7.github.io/democratized-software-production/building-well/) — this paper treats the side of systems and organizations; the companion treats the side of the people who build.
 
 ## Abstract
 
@@ -157,7 +157,7 @@ The response is not to stop building. It is to make reuse cheaper than reinventi
 
 ## References
 
-- Conway, M. E. "How Do Committees Invent?" Datamation, April 1968. Full text on the author's site: https://www.melconway.com/research/committees.html (The observation that an organization's structure is reflected in the structure of the systems it builds; a foundation for this paper's discussion of silo formation.)
-- Brooks, F. P. The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley, 1975. ISBN 0-201-00650-2. (A classic on the cost structure of software production, including why adding people does not proportionally add output.)
-- Cunningham, W. "The WyCash Portfolio Management System". Addendum to the Proceedings of OOPSLA '92, pp. 29-30, 1992. doi:10.1145/157709.157715. Full text on the author's site: https://c2.com/doc/oopsla92.html (An early treatment of technical debt under the metaphor of debt; the term "technical debt" itself does not appear in the report. Corresponds to this paper's notion of operational debt.)
-- Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". Communications of the ACM, 15(12), pp. 1053-1058, 1972. doi:10.1145/361598.361623. (A classic on the criteria for dividing systems; a foundation for this paper's position of standardizing boundaries only.)
+- Conway, M. E. "How Do Committees Invent?" Datamation, April 1968. Full text on the author's site: [https://www.melconway.com/research/committees.html](https://www.melconway.com/research/committees.html) (The observation that an organization's structure is reflected in the structure of the systems it builds; a foundation for this paper's discussion of silo formation.)
+- Brooks, F. P. The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley, 1975. ISBN [0-201-00650-2](https://openlibrary.org/isbn/0201006502). (A classic on the cost structure of software production, including why adding people does not proportionally add output.)
+- Cunningham, W. "The WyCash Portfolio Management System". Addendum to the Proceedings of OOPSLA '92, pp. 29-30, 1992. doi:[10.1145/157709.157715](https://doi.org/10.1145/157709.157715). Full text on the author's site: [https://c2.com/doc/oopsla92.html](https://c2.com/doc/oopsla92.html) (An early treatment of technical debt under the metaphor of debt; the term "technical debt" itself does not appear in the report. Corresponds to this paper's notion of operational debt.)
+- Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". Communications of the ACM, 15(12), pp. 1053-1058, 1972. doi:[10.1145/361598.361623](https://doi.org/10.1145/361598.361623). (A classic on the criteria for dividing systems; a foundation for this paper's position of standardizing boundaries only.)

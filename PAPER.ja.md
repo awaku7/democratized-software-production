@@ -4,7 +4,7 @@
 - 著者: H. Ukawa（UAG Project）
 - 文書状態: 論考 v0.1、議論のため公開（2026-12-03）
 - 本書は日本語版である。英語版 `PAPER.md` と内容に相違がある場合は英語版を正とする。
-- 関連する論考: 「作れるようになった人が、きっちり作るために」（第2論考） https://awaku7.github.io/democratized-software-production/building-well/ja/ — 本書が仕組みと組織の側を扱ったのに対し、そちらは作る人の側を扱う。
+- 関連する論考: 「作れるようになった人が、きっちり作るために」（第2論考） [https://awaku7.github.io/democratized-software-production/building-well/ja/](https://awaku7.github.io/democratized-software-production/building-well/ja/) — 本書が仕組みと組織の側を扱ったのに対し、そちらは作る人の側を扱う。
 
 ## 要旨
 
@@ -157,7 +157,7 @@ AIで作られた成果物の中には、作った本人にも中身を説明で
 
 ## 参考文献
 
-- Conway, M. E. "How Do Committees Invent?" Datamation, April 1968. 著者サイトに全文: https://www.melconway.com/research/committees.html （組織の構造が、その組織の作るシステムの構造に映るという指摘。本書のサイロ化の議論の土台。）
-- Brooks, F. P. The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley, 1975. ISBN 0-201-00650-2（人を増やしても生産は比例して増えないことなど、ソフトウェア生産の費用構造についての古典。）
-- Cunningham, W. "The WyCash Portfolio Management System". Addendum to the Proceedings of OOPSLA '92, pp. 29-30, 1992. doi:10.1145/157709.157715. 著者サイトに全文: https://c2.com/doc/oopsla92.html （借金の比喩で技術的な負債を論じた初期の文献。なお「技術的負債」という言葉自体はこの報告には出てこない。本書の「運用の負債」の考え方に対応する。）
-- Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". Communications of the ACM, 15(12), pp. 1053-1058, 1972. doi:10.1145/361598.361623（システムを分ける基準についての古典。本書の「境目だけをそろえる」の考え方の土台。）
+- Conway, M. E. "How Do Committees Invent?" Datamation, April 1968. 著者サイトに全文: [https://www.melconway.com/research/committees.html](https://www.melconway.com/research/committees.html) （組織の構造が、その組織の作るシステムの構造に映るという指摘。本書のサイロ化の議論の土台。）
+- Brooks, F. P. The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley, 1975. ISBN [0-201-00650-2](https://openlibrary.org/isbn/0201006502)（人を増やしても生産は比例して増えないことなど、ソフトウェア生産の費用構造についての古典。）
+- Cunningham, W. "The WyCash Portfolio Management System". Addendum to the Proceedings of OOPSLA '92, pp. 29-30, 1992. doi:[10.1145/157709.157715](https://doi.org/10.1145/157709.157715). 著者サイトに全文: [https://c2.com/doc/oopsla92.html](https://c2.com/doc/oopsla92.html) （借金の比喩で技術的な負債を論じた初期の文献。なお「技術的負債」という言葉自体はこの報告には出てこない。本書の「運用の負債」の考え方に対応する。）
+- Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". Communications of the ACM, 15(12), pp. 1053-1058, 1972. doi:[10.1145/361598.361623](https://doi.org/10.1145/361598.361623)（システムを分ける基準についての古典。本書の「境目だけをそろえる」の考え方の土台。）

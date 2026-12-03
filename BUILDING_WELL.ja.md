@@ -4,7 +4,7 @@
 - 著者: H. Ukawa（UAG Project）
 - 文書状態: 論考 v0.1、議論のため公開（2026-12-03）
 - 本書は日本語版である。英語版 `BUILDING_WELL.md` と内容に相違がある場合は英語版を正とする。
-- 関連する論考: 「作れる人が増えた時代のソフトウェア生産」（第1論考） https://awaku7.github.io/democratized-software-production/paper/ja/ — 第1論考が仕組みと組織の側を扱ったのに対し、本書は作る人の側を扱う。
+- 関連する論考: 「作れる人が増えた時代のソフトウェア生産」（第1論考） [https://awaku7.github.io/democratized-software-production/paper/ja/](https://awaku7.github.io/democratized-software-production/paper/ja/) — 第1論考が仕組みと組織の側を扱ったのに対し、本書は作る人の側を扱う。
 
 ## 要旨
 
@@ -126,7 +126,7 @@ AIは、その全部を助けられる。作ることだけでなく、教える
 
 ## 参考文献
 
-- Naur, P. "Programming as Theory Building". Microprocessing and Microprogramming, 15, pp. 253-261, 1985. doi:10.1016/0165-6074(85)90032-8（プログラミングの成果物はコードではなく、作者の頭の中にできた理解だという論。本書2章の土台。）
-- Brooks, F. P. The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley, 1975. ISBN 0-201-00650-2.（ソフトウェア開発の難しさが、書くこと以外の場所にあることを示した古典。）
-- Standard.site. "One schema. Every platform." https://standard.site/ （AT Protocol上の長文公開のための共通スキーマ。本書6章の実例。）
-- Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". Communications of the ACM, 15(12), pp. 1053-1058, 1972. doi:10.1145/361598.361623.（分ける基準と、隠すべきことについての古典。本書の「境目」の考え方の土台。）
+- Naur, P. "Programming as Theory Building". Microprocessing and Microprogramming, 15, pp. 253-261, 1985. doi:[10.1016/0165-6074(85)90032-8](https://doi.org/10.1016/0165-6074(85)90032-8)（プログラミングの成果物はコードではなく、作者の頭の中にできた理解だという論。本書2章の土台。）
+- Brooks, F. P. The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley, 1975. ISBN [0-201-00650-2](https://openlibrary.org/isbn/0201006502).（ソフトウェア開発の難しさが、書くこと以外の場所にあることを示した古典。）
+- Standard.site. "One schema. Every platform." [https://standard.site/](https://standard.site/) （AT Protocol上の長文公開のための共通スキーマ。本書6章の実例。）
+- Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". Communications of the ACM, 15(12), pp. 1053-1058, 1972. doi:[10.1145/361598.361623](https://doi.org/10.1145/361598.361623).（分ける基準と、隠すべきことについての古典。本書の「境目」の考え方の土台。）

@@ -13,19 +13,32 @@ must act on that asymmetry: make reuse cheaper than reinvention,
 separate prototypes from production, register what is built
 automatically, and name an owner before use widens.
 
-## Read the paper
+A companion essay, **What New Builders Need to Build Well**, treats
+the other side of the same change: what young and non-professional
+builders — including independent developers outside organizations —
+need in order to build well: a minimum understanding of how systems
+work, the habit of verifying, and experience of failure accumulated
+cheaply, with AI used as a teacher and a reviewer, not only as a
+builder.
 
-- Published: https://awaku7.github.io/democratized-software-production/paper/ (English),
+## Read the essays
+
+- First essay: https://awaku7.github.io/democratized-software-production/paper/ (English),
   https://awaku7.github.io/democratized-software-production/paper/ja/ (Japanese)
+- Second essay: https://awaku7.github.io/democratized-software-production/building-well/ (English),
+  https://awaku7.github.io/democratized-software-production/building-well/ja/ (Japanese)
 - Sources in this repository:
   - `PAPER.md` — English (prevails in case of divergence)
   - `PAPER.ja.md` — Japanese
+  - `BUILDING_WELL.md` — English (prevails in case of divergence)
+  - `BUILDING_WELL.ja.md` — Japanese
 
 ## Repository layout
 
-- The two Markdown files above are the canonical texts.
+- The four Markdown files above are the canonical texts.
 - `tools/build_pages.py` regenerates the GitHub Pages HTML
-  (`index.html`, `paper/index.html`, `paper/ja/index.html`) from them
+  (`index.html`, `paper/index.html`, `paper/ja/index.html`,
+  `building-well/index.html`, `building-well/ja/index.html`) from them
   using only the Python standard library. Re-run it after editing the
   sources.
 
@@ -39,17 +52,24 @@ automatically, and name an owner before use widens.
 
 AIによってソフトウェアを作れる人が広がる裏側で進む、構造的な弊害についての論考である。扱うのは、サイロ化、車輪の再発明、運用の負債の3つ。中心の主張は、作る費用だけが下がり、探す、確かめる、守る、続ける、片付ける費用は下がっていないこと、そして対処はその非対称に働きかけるべきだということである。再利用を再発明より安くする。試作と本番を分ける。作ったものを自動で登録する。広げる前に責任者を決める。
 
-## 論文を読む
+対になる論考「作れるようになった人が、きっちり作るために」は、同じ変化のもう一方の側、作る人の側を扱う。若者や、開発を本業としない人、そして組織に属さない個人開発者が、きっちり作るために必要なもの。最低限の仕組みの理解、確かめる習慣、安く積んだ失敗の経験。そしてAIを、作らせる相手としてだけでなく、先生として、レビュアーとして使うことである。
 
-- 公開ページ: https://awaku7.github.io/democratized-software-production/paper/ja/ （日本語）、
+## 論考を読む
+
+- 第1論考: https://awaku7.github.io/democratized-software-production/paper/ja/ （日本語）、
   https://awaku7.github.io/democratized-software-production/paper/ （英語）
+- 第2論考: https://awaku7.github.io/democratized-software-production/building-well/ja/ （日本語）、
+  https://awaku7.github.io/democratized-software-production/building-well/ （英語）
 - このリポジトリ内の原稿:
   - `PAPER.ja.md` — 日本語
   - `PAPER.md` — 英語（内容に相違がある場合は英語版を正とする）
+  - `BUILDING_WELL.ja.md` — 日本語
+  - `BUILDING_WELL.md` — 英語（内容に相違がある場合は英語版を正とする）
 
 ## リポジトリの構成
 
-- 正本は上記の Markdown 2ファイルである。
+- 正本は上記の Markdown 4ファイルである。
 - `tools/build_pages.py` が、Python の標準機能だけで GitHub Pages 用の
-  HTML（`index.html`、`paper/index.html`、`paper/ja/index.html`）を
+  HTML（`index.html`、`paper/index.html`、`paper/ja/index.html`、
+  `building-well/index.html`、`building-well/ja/index.html`）を
   生成する。原稿を直したら再実行すること。

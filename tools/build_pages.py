@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Build the GitHub Pages HTML files from the Markdown paper sources.
 
-The canonical texts are PAPER.md (English) and PAPER.ja.md (Japanese).
-This script converts them with a small standard-library-only Markdown
-subset (headings, paragraphs, lists, bold, inline code), writes the
-English page at paper/index.html, the Japanese page at
-paper/ja/index.html, and a small landing page at index.html.
-Re-run after editing the sources.
+The canonical texts are PAPER.md / PAPER.ja.md (the first essay) and
+BUILDING_WELL.md / BUILDING_WELL.ja.md (the second essay). This script
+converts them with a small standard-library-only Markdown subset
+(headings, paragraphs, lists, bold, inline code), writes the English
+pages at paper/index.html and building-well/index.html, the Japanese
+pages under paper/ja/ and building-well/ja/, and a small landing page
+at index.html. Re-run after editing the sources.
 """
 
 from __future__ import annotations
@@ -39,16 +40,27 @@ LANDING = """<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Software Production When Everyone Can Build</title>
+<title>Software Production Essays — H. Ukawa</title>
 </head>
 <body>
-<h1>Software Production When Everyone Can Build</h1>
-<p>Silo formation, wheel reinvention, and operational debt in the age
-of AI-assisted development. A position paper by H. Ukawa (UAG
-Project), v0.1, for discussion.</p>
+<h1>Software Production Essays</h1>
+<p>Two position papers by H. Ukawa (UAG Project), v0.1, for
+discussion, on software production in the age of AI-assisted
+development.</p>
+<h2>1. Software Production When Everyone Can Build</h2>
+<p>Silo formation, wheel reinvention, and operational debt, and what
+systems and organizations can do about them.</p>
 <ul>
-<li><a href="paper/">Paper (English)</a></li>
-<li><a href="paper/ja/">Paper (Japanese)</a></li>
+<li><a href="paper/">Essay (English)</a></li>
+<li><a href="paper/ja/">Essay (Japanese)</a></li>
+</ul>
+<h2>2. What New Builders Need to Build Well</h2>
+<p>Knowledge, habits, and cheap failures for young and
+non-professional builders, including independent developers outside
+organizations.</p>
+<ul>
+<li><a href="building-well/">Essay (English)</a></li>
+<li><a href="building-well/ja/">Essay (Japanese)</a></li>
 </ul>
 <p>See the repository README for details. License: CC BY 4.0.</p>
 </body>
@@ -132,6 +144,18 @@ def main() -> None:
         "paper/ja/index.html",
         "ja",
         "作れる人が増えた時代のソフトウェア生産",
+    )
+    build(
+        "BUILDING_WELL.md",
+        "building-well/index.html",
+        "en",
+        "What New Builders Need to Build Well",
+    )
+    build(
+        "BUILDING_WELL.ja.md",
+        "building-well/ja/index.html",
+        "ja",
+        "作れるようになった人が、きっちり作るために",
     )
     (ROOT / "index.html").write_text(LANDING, encoding="utf-8")
     print("wrote index.html")

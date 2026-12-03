@@ -65,7 +65,7 @@ organizations.</p>
 <li><a href="building-well/ja/">Essay (Japanese)</a></li>
 </ul>
 <h2>3. Choosing and Trusting Software When Everyone Can Build</h2>
-<p>What users and society need: signals that are costly to fake,
+<p>What users and society need: evidence that costs money, time, or effort,
 registration, reputation, verification, and the ability to leave.</p>
 <ul>
 <li><a href="choosing-and-trusting/">Essay (English)</a></li>

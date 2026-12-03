@@ -23,8 +23,9 @@ builder.
 
 A third essay, **Choosing and Trusting Software When Everyone Can
 Build**, treats the side of users and society: when anyone can
-publish, appearance no longer grounds trust; the grounds are signals
-costly to fake, registration, reputation, and verification — and,
+publish, appearance no longer grounds trust; the grounds are evidence
+that costs money, time, or effort, together with registration,
+reputation, and verification — and,
 above all, widening the range in which trust is unnecessary, through
 small authority, separated data, and the ability to leave.
 
@@ -66,7 +67,7 @@ AIによってソフトウェアを作れる人が広がる裏側で進む、構
 
 対になる論考「作れるようになった人が、きっちり作るために」は、同じ変化のもう一方の側、作る人の側を扱う。若者や、開発を本業としない人、そして組織に属さない個人開発者が、きっちり作るために必要なもの。最低限の仕組みの理解、確かめる習慣、安く積んだ失敗の経験。そしてAIを、作らせる相手としてだけでなく、先生として、レビュアーとして使うことである。
 
-第3論考「選ぶことと信じること」は、使う側と社会の側を扱う。誰でも公開できる時代には、見た目は信じる根拠にならない。根拠になるのは、偽るのに費用がかかる信号と、登録と評判と検証である。そして何より、権限を絞り、データを分け、いつでも移れる形にして、信じなくて済む範囲を広げることである。
+第3論考「選ぶことと信じること」は、使う側と社会の側を扱う。誰でも公開できる時代には、見た目は信じる根拠にならない。根拠になるのは、お金や時間や手間がかかる証拠と、登録と評判と検証である。そして何より、権限を絞り、データを分け、いつでも移れる形にして、信じなくて済む範囲を広げることである。
 
 ## 論考を読む
 

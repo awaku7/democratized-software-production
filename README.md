@@ -21,26 +21,38 @@ work, the habit of verifying, and experience of failure accumulated
 cheaply, with AI used as a teacher and a reviewer, not only as a
 builder.
 
+A third essay, **Choosing and Trusting Software When Everyone Can
+Build**, treats the side of users and society: when anyone can
+publish, appearance no longer grounds trust; the grounds are signals
+costly to fake, registration, reputation, and verification — and,
+above all, widening the range in which trust is unnecessary, through
+small authority, separated data, and the ability to leave.
+
 ## Read the essays
 
 - First essay: https://awaku7.github.io/democratized-software-production/paper/ (English),
   https://awaku7.github.io/democratized-software-production/paper/ja/ (Japanese)
 - Second essay: https://awaku7.github.io/democratized-software-production/building-well/ (English),
   https://awaku7.github.io/democratized-software-production/building-well/ja/ (Japanese)
+- Third essay: https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ (English),
+  https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/ (Japanese)
 - Sources in this repository:
   - `PAPER.md` — English (prevails in case of divergence)
   - `PAPER.ja.md` — Japanese
   - `BUILDING_WELL.md` — English (prevails in case of divergence)
   - `BUILDING_WELL.ja.md` — Japanese
+  - `CHOOSING_TRUST.md` — English (prevails in case of divergence)
+  - `CHOOSING_TRUST.ja.md` — Japanese
 
 ## Repository layout
 
-- The four Markdown files above are the canonical texts.
+- The six Markdown files above are the canonical texts.
 - `tools/build_pages.py` regenerates the GitHub Pages HTML
   (`index.html`, `paper/index.html`, `paper/ja/index.html`,
-  `building-well/index.html`, `building-well/ja/index.html`) from them
-  using only the Python standard library. Re-run it after editing the
-  sources.
+  `building-well/index.html`, `building-well/ja/index.html`,
+  `choosing-and-trusting/index.html`,
+  `choosing-and-trusting/ja/index.html`) from them using only the
+  Python standard library. Re-run it after editing the sources.
 
 ---
 
@@ -54,22 +66,30 @@ AIによってソフトウェアを作れる人が広がる裏側で進む、構
 
 対になる論考「作れるようになった人が、きっちり作るために」は、同じ変化のもう一方の側、作る人の側を扱う。若者や、開発を本業としない人、そして組織に属さない個人開発者が、きっちり作るために必要なもの。最低限の仕組みの理解、確かめる習慣、安く積んだ失敗の経験。そしてAIを、作らせる相手としてだけでなく、先生として、レビュアーとして使うことである。
 
+第3論考「選ぶことと信じること」は、使う側と社会の側を扱う。誰でも公開できる時代には、見た目は信じる根拠にならない。根拠になるのは、偽るのに費用がかかる信号と、登録と評判と検証である。そして何より、権限を絞り、データを分け、いつでも移れる形にして、信じなくて済む範囲を広げることである。
+
 ## 論考を読む
 
 - 第1論考: https://awaku7.github.io/democratized-software-production/paper/ja/ （日本語）、
   https://awaku7.github.io/democratized-software-production/paper/ （英語）
 - 第2論考: https://awaku7.github.io/democratized-software-production/building-well/ja/ （日本語）、
   https://awaku7.github.io/democratized-software-production/building-well/ （英語）
+- 第3論考: https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/ （日本語）、
+  https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ （英語）
 - このリポジトリ内の原稿:
   - `PAPER.ja.md` — 日本語
   - `PAPER.md` — 英語（内容に相違がある場合は英語版を正とする）
   - `BUILDING_WELL.ja.md` — 日本語
   - `BUILDING_WELL.md` — 英語（内容に相違がある場合は英語版を正とする）
+  - `CHOOSING_TRUST.ja.md` — 日本語
+  - `CHOOSING_TRUST.md` — 英語（内容に相違がある場合は英語版を正とする）
 
 ## リポジトリの構成
 
-- 正本は上記の Markdown 4ファイルである。
+- 正本は上記の Markdown 6ファイルである。
 - `tools/build_pages.py` が、Python の標準機能だけで GitHub Pages 用の
   HTML（`index.html`、`paper/index.html`、`paper/ja/index.html`、
-  `building-well/index.html`、`building-well/ja/index.html`）を
+  `building-well/index.html`、`building-well/ja/index.html`、
+  `choosing-and-trusting/index.html`、
+  `choosing-and-trusting/ja/index.html`）を
   生成する。原稿を直したら再実行すること。

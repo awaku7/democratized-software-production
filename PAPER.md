@@ -5,6 +5,7 @@
 - Status: Position paper v0.1, published for discussion (2026-12-03)
 - This is the English text. A Japanese version is available as `PAPER.ja.md`; in case of divergence, this English text prevails.
 - Companion essay: "What New Builders Need to Build Well" (the second essay) [https://awaku7.github.io/democratized-software-production/building-well/](https://awaku7.github.io/democratized-software-production/building-well/) — this paper treats the side of systems and organizations; the companion treats the side of the people who build.
+- A third essay, "Choosing and Trusting Software When Everyone Can Build," treats the side of users and society: [https://awaku7.github.io/democratized-software-production/choosing-and-trusting/](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/)
 
 ## Abstract
 

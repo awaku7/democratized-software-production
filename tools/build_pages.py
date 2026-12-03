@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Build the GitHub Pages HTML files from the Markdown paper sources.
 
-The canonical texts are PAPER.md / PAPER.ja.md (the first essay) and
-BUILDING_WELL.md / BUILDING_WELL.ja.md (the second essay). This script
-converts them with a small standard-library-only Markdown subset
-(headings, paragraphs, lists, bold, inline code), writes the English
-pages at paper/index.html and building-well/index.html, the Japanese
-pages under paper/ja/ and building-well/ja/, and a small landing page
-at index.html. Re-run after editing the sources.
+The canonical texts are PAPER.md / PAPER.ja.md (the first essay),
+BUILDING_WELL.md / BUILDING_WELL.ja.md (the second essay), and
+CHOOSING_TRUST.md / CHOOSING_TRUST.ja.md (the third essay). This
+script converts them with a small standard-library-only Markdown
+subset (headings, paragraphs, lists, bold, inline code, links),
+writes the English pages at paper/index.html, building-well/index.html
+and choosing-and-trusting/index.html, the Japanese pages under each
+essay's ja/ directory, and a small landing page at index.html.
+Re-run after editing the sources.
 """
 
 from __future__ import annotations
@@ -44,7 +46,7 @@ LANDING = """<!DOCTYPE html>
 </head>
 <body>
 <h1>Software Production Essays</h1>
-<p>Two position papers by H. Ukawa (UAG Project), v0.1, for
+<p>Three position papers by H. Ukawa (UAG Project), v0.1, for
 discussion, on software production in the age of AI-assisted
 development.</p>
 <h2>1. Software Production When Everyone Can Build</h2>
@@ -61,6 +63,13 @@ organizations.</p>
 <ul>
 <li><a href="building-well/">Essay (English)</a></li>
 <li><a href="building-well/ja/">Essay (Japanese)</a></li>
+</ul>
+<h2>3. Choosing and Trusting Software When Everyone Can Build</h2>
+<p>What users and society need: signals that are costly to fake,
+registration, reputation, verification, and the ability to leave.</p>
+<ul>
+<li><a href="choosing-and-trusting/">Essay (English)</a></li>
+<li><a href="choosing-and-trusting/ja/">Essay (Japanese)</a></li>
 </ul>
 <p>See the repository README for details. License: CC BY 4.0.</p>
 </body>
@@ -157,6 +166,18 @@ def main() -> None:
         "building-well/ja/index.html",
         "ja",
         "作れるようになった人が、きっちり作るために",
+    )
+    build(
+        "CHOOSING_TRUST.md",
+        "choosing-and-trusting/index.html",
+        "en",
+        "Choosing and Trusting Software When Everyone Can Build",
+    )
+    build(
+        "CHOOSING_TRUST.ja.md",
+        "choosing-and-trusting/ja/index.html",
+        "ja",
+        "選ぶことと信じること",
     )
     (ROOT / "index.html").write_text(LANDING, encoding="utf-8")
     print("wrote index.html")

@@ -8,7 +8,7 @@
 
 ## Abstract
 
-More people can build, and more software is published. What has become scarce as a result is, on the users' side, the ability to choose and grounds for trust. In an age when AI can polish any surface, appearance no longer reveals what is inside, and the identity of the builder is hard to see. This essay organizes what users and society need. Grounds for trust are signals that are costly to fake. Users need a small discipline: check the source, look at the authority requested, try things small. Society needs mechanisms of registration, reputation, and verification. And the goal is not to make everything trustworthy, but to widen the range in which trust is unnecessary — authority kept small, data kept separate, and exit always possible.
+More people can build, and more software is published. What has become scarce as a result is, on the users' side, the ability to choose and grounds for trust. In an age when AI can polish any surface, appearance no longer reveals what is inside, and the identity of the builder is hard to see. This essay organizes what users and society need. Grounds for trust are evidence that costs money, time, or effort to produce. Users need a small discipline: check the source, look at the authority requested, try things small. Society needs mechanisms of registration, reputation, and verification. And the goal is not to make everything trustworthy, but to widen the range in which trust is unnecessary — authority kept small, data kept separate, and exit always possible.
 
 ## 1. Introduction
 
@@ -32,12 +32,12 @@ Economics has a classic for this state. In 1970, Akerlof showed that in a market
 
 ## 3. What can and cannot ground trust
 
-What, then, grounds trust? The clues organize well when thought of as signals. As Spence showed in 1973, a signal is reliable when it is costly to fake. In other words, only evidence that the genuine can produce naturally, and the fake only with difficulty, counts as evidence. A signal that costs nothing can be produced by anyone, and grounds nothing.
+What, then, grounds trust? A contrast makes it clear. A hundred five-star reviews can now be bought. Three years of continuing updates cannot. Neither can a public record kept under a real name, built up over years; it cannot be made today. The difference between evidence that counts and evidence that does not lies here: evidence that costs money, time, or effort is reliable, and evidence that is cheap to produce is not. Economics calls such evidence a "signal," and holds that only signals costly to fake can be relied on (Spence, 1973).
 
 Weak grounds:
 
 - A polished appearance, sales copy, prompt and courteous replies alone. These are now cheap to produce.
-- Star counts and review counts. A hundred five-star reviews can now be bought.
+- Star counts and review counts. They can be manipulated, and bought.
 - Popularity measured in downloads alone. It can be manufactured at the start.
 
 Stronger grounds:
@@ -46,7 +46,7 @@ Stronger grounds:
 - **Being continued** — Updates that continue, and a record of responses to problems. Time cannot be faked.
 - **Other people's eyes** — Reviews in words, verifications, audits, by third parties. What the author does not say about themselves is a ground.
 - **Registration and identity** — Being registered in a managed place, traceable to an owner. The first essay's "register what you build" is a duty of the builder and, at the same time, a ground for the user.
-- **Visibility of the inside** — Code and specifications published, leaving room to verify. Being able to show is itself a signal.
+- **Visibility of the inside** — Code and specifications published, leaving room to verify. Being able to show is itself evidence.
 
 ## 4. A discipline for users
 
@@ -84,7 +84,7 @@ Reputation mechanisms have a problem of coldness toward new builders. Having no 
 
 ## 8. Conclusion
 
-In an age when anyone can build, what is scarce is the ability to choose and grounds for trust. Appearance is no ground. Grounds are signals that are costly to fake, time spent continuing, third parties' eyes, and traceable registration.
+In an age when anyone can build, what is scarce is the ability to choose and grounds for trust. Appearance is no ground. Grounds are evidence costly in money, time, or effort, time spent continuing, third parties' eyes, and traceable registration.
 
 Users need a discipline of verifying; society needs mechanisms of registration, reputation, and verification. Above all, the range in which trust is unnecessary must be widened. When three things are in place — being able to choose, being able to verify, and being able to leave — the freedom to build no longer has to be bought with the users' unease.
 

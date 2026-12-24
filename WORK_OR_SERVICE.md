@@ -48,7 +48,7 @@ Figure: the stages of naming. The responsibility borne grows to the right.
 
 Users can adjust their expectations by the name. Authors need carry only the responsibility that matches the name they took. When in doubt, take the name one stage lower; raising it later is always possible.
 
-An honest name also builds trust. Writing "this is a prototype; it is not known when it will end" gives up the appearance of size, and is close to what the third essay called evidence that costs money, time, or effort. Forms for showing the stage already exist: early-access labels in game stores and beta markings do exactly this, and people still come to things named as unfinished.
+An honest name also builds trust. Writing "this is a prototype; it is not known when it will end" gives up the appearance of size, and is close to what the third essay called evidence that costs money, time, or effort. Forms for showing the stage already exist: [early-access labels](https://partner.steamgames.com/doc/store/earlyaccess) in game stores and beta markings do exactly this, and people still come to things named as unfinished.
 
 ## 5. Whoever names it a service has questions to answer
 
@@ -77,7 +77,7 @@ This much writing is enough for the user's side to judge. No grand document is n
 
 Declarations can be lied about. But if a declaration is public and tied to reputation, the cost of lying rises. Not answering is itself information for the user's side.
 
-Declaration and display already operate at scale. Google Play's Data safety has, since 2022, required every app to declare what data it collects and how it protects it, and shows the answers on the store listing; accuracy is the developer's responsibility, and discrepancies bring enforcement. Even the placing of a contact has a standard: security.txt (RFC 9116), a file at a fixed location carrying a contact and an expiry, with only two required fields.
+Declaration and display already operate at scale. [Google Play's Data safety](https://support.google.com/googleplay/android-developer/answer/10787469?authuser=86&hl=iw) has, since 2022, required every app to declare what data it collects and how it protects it, and shows the answers on the store listing; accuracy is the developer's responsibility, and discrepancies bring enforcement. Even the placing of a contact has a standard: [security.txt](https://www.rfc-editor.org/rfc/rfc9116) (RFC 9116), a file at a fixed location carrying a contact and an expiry, with only two required fields.
 
 ## 6. What AI alone cannot yet do
 
@@ -132,7 +132,7 @@ For those who have already published, this essay offers not blame but a form of 
 The AI and platforms that help with publishing can also do things.
 
 - Put the questions of Section 5 to the author, just before publication.
-- Check automatically where keys are kept and how wide authority runs; mechanisms such as GitHub's secret scanning, which find embedded keys before publication and stop them, already operate.
+- Check automatically where keys are kept and how wide authority runs; mechanisms such as [GitHub's secret scanning](https://docs.github.com/en/enterprise-server@3.14/code-security/concepts/secret-security/about-push-protection), which find embedded keys before publication and stop them, already operate.
 - Provide safe defaults, and report dangerous settings with their reasons.
 - Make the stage name (work, prototype, service) a choice in the form of publication.
 - Separate the AI that builds from the AI that verifies.

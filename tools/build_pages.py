@@ -32,7 +32,7 @@ body {{ max-width: 44em; margin: 2em auto; padding: 0 1em;
        line-height: 1.7; font-family: sans-serif; }}
 h1 {{ font-size: 1.6em; }} h2 {{ font-size: 1.3em; margin-top: 1.6em; }}
 h3 {{ font-size: 1.1em; margin-top: 1.3em; }}
-img {{ max-width: 100%; height: auto; }}
+img {{ max-width: 100%; height: auto; display: block; margin: 1em auto; }}
 </style>
 </head>
 <body>

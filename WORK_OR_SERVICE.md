@@ -60,6 +60,7 @@ Whoever takes the name of a service should, at publication, have answers to the 
 - Who answers for it? Where does one go when in trouble?
 - When it ends, what happens to the entrusted data? Can it be taken out?
 - Are the code and the history of its changes under the author's own control? If they live only inside a tool, can they be taken out?
+- Can the code be seen from outside? Can it at least be placed in a public repository (secrets excluded)?
 
 Here is a filled-in example, for a small posting service at the prototype stage.
 
@@ -70,8 +71,9 @@ Here is a filled-in example, for a small posting service at the prototype stage.
 - Who answers, and where: The author. Contact at the bottom of this page.
 - When it ends: Notice one month ahead, and posted content can be taken out as files.
 - History: The code and the history of its changes are kept in the author's repository.
+- Publication: The code is placed in a public repository (no secrets included).
 
-This much writing is enough for the user's side to judge. No grand document is needed.
+This much writing is enough for the user's side to judge. No grand document is needed. If the code itself is public as well, third-party eyes can enter, and if the author cannot continue, someone else can take over.
 
 Declarations can be lied about. But if a declaration is public and tied to reputation, the cost of lying rises. Not answering is itself information for the user's side.
 
@@ -119,7 +121,7 @@ One more important point. Even in a service no longer used, the users' data rema
 
 For those who have already published, this essay offers not blame but a form of responsibility that can still be built. It can be repaired from the moment it is noticed.
 
-- **Check first** — The data being held, the authority being requested, where the keys are. The safety of current users comes first. Move the code and its history under your own control as well.
+- **Check first** — The data being held, the authority being requested, where the keys are. The safety of current users comes first. Move the code and its history under your own control as well. Place the code in a public repository (secrets excluded).
 - **Match the name to the reality** — If it is really a prototype, rewrite it to say so. An honest correction reads to users as sincerity.
 - **Name who answers, and where to reach them** — So that trouble has a destination.
 - **Add tests and records** — Not everything at once; leave what has been verified, from where it was verified.

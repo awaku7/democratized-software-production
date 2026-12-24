@@ -44,7 +44,7 @@ The first response is to separate the stages of publication by name.
 
 ![The stages of naming](work-or-service/stages.svg)
 
-Figure: the stages of naming. The responsibility borne grows to the right.
+Figure: the stages of naming. The responsibility borne grows further down.
 
 Users can adjust their expectations by the name. Authors need carry only the responsibility that matches the name they took. When in doubt, take the name one stage lower; raising it later is always possible.
 

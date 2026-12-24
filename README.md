@@ -29,6 +29,16 @@ reputation, and verification — and,
 above all, widening the range in which trust is unnecessary, through
 small authority, separated data, and the ability to leave.
 
+A fourth essay, **A Work Is Not a Service**, treats the act of
+publishing, on the boundary between builders and users: the costs of
+building and of publishing have fallen, but the cost of continuing
+has not. A work may be made and be done; a service is a promise.
+Separate the names — work, prototype, service — and whoever names
+something a service answers, at publication, for the data it holds,
+its security, its testing, who answers for it, and what happens when
+it ends. Written for two readers: those about to publish, and those
+who already have.
+
 ## Read the essays
 
 - First essay: https://awaku7.github.io/democratized-software-production/paper/ (English),
@@ -37,6 +47,8 @@ small authority, separated data, and the ability to leave.
   https://awaku7.github.io/democratized-software-production/building-well/ja/ (Japanese)
 - Third essay: https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ (English),
   https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/ (Japanese)
+- Fourth essay: https://awaku7.github.io/democratized-software-production/work-or-service/ (English),
+  https://awaku7.github.io/democratized-software-production/work-or-service/ja/ (Japanese)
 - Sources in this repository:
   - `PAPER.md` — English (prevails in case of divergence)
   - `PAPER.ja.md` — Japanese
@@ -44,15 +56,19 @@ small authority, separated data, and the ability to leave.
   - `BUILDING_WELL.ja.md` — Japanese
   - `CHOOSING_TRUST.md` — English (prevails in case of divergence)
   - `CHOOSING_TRUST.ja.md` — Japanese
+  - `WORK_OR_SERVICE.md` — English (prevails in case of divergence)
+  - `WORK_OR_SERVICE.ja.md` — Japanese
 
 ## Repository layout
 
-- The six Markdown files above are the canonical texts.
+- The eight Markdown files above are the canonical texts.
 - `tools/build_pages.py` regenerates the GitHub Pages HTML
   (`index.html`, `paper/index.html`, `paper/ja/index.html`,
   `building-well/index.html`, `building-well/ja/index.html`,
   `choosing-and-trusting/index.html`,
-  `choosing-and-trusting/ja/index.html`) from them using only the
+  `choosing-and-trusting/ja/index.html`,
+  `work-or-service/index.html`, `work-or-service/ja/index.html`)
+  from them using only the
   Python standard library. Re-run it after editing the sources.
 
 ---
@@ -69,6 +85,8 @@ AIによってソフトウェアを作れる人が広がる裏側で進む、構
 
 第3論考「選ぶことと信じること」は、使う側と社会の側を扱う。誰でも公開できる時代には、見た目は信じる根拠にならない。根拠になるのは、お金や時間や手間がかかる証拠と、登録と評判と検証である。そして何より、権限を絞り、データを分け、いつでも移れる形にして、信じなくて済む範囲を広げることである。
 
+第4論考「作品とサービスは違う」は、作る人と使う人の境目にある「公開する」という行為を扱う。作る費用も公開する費用も下がったが、続ける費用は下がっていない。作品は作って終わってよいが、サービスは使う人との約束である。名乗りを作品・試作・サービスに分け、サービスと名乗るなら、預かるデータ、セキュリティ、テスト、責任者、やめるときの扱いに答えて公開する。これから公開する人と、すでに公開した人の、両方に向けて書いた。
+
 ## 論考を読む
 
 - 第1論考: https://awaku7.github.io/democratized-software-production/paper/ja/ （日本語）、
@@ -77,6 +95,8 @@ AIによってソフトウェアを作れる人が広がる裏側で進む、構
   https://awaku7.github.io/democratized-software-production/building-well/ （英語）
 - 第3論考: https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ja/ （日本語）、
   https://awaku7.github.io/democratized-software-production/choosing-and-trusting/ （英語）
+- 第4論考: https://awaku7.github.io/democratized-software-production/work-or-service/ja/ （日本語）、
+  https://awaku7.github.io/democratized-software-production/work-or-service/ （英語）
 - このリポジトリ内の原稿:
   - `PAPER.ja.md` — 日本語
   - `PAPER.md` — 英語（内容に相違がある場合は英語版を正とする）
@@ -84,13 +104,16 @@ AIによってソフトウェアを作れる人が広がる裏側で進む、構
   - `BUILDING_WELL.md` — 英語（内容に相違がある場合は英語版を正とする）
   - `CHOOSING_TRUST.ja.md` — 日本語
   - `CHOOSING_TRUST.md` — 英語（内容に相違がある場合は英語版を正とする）
+  - `WORK_OR_SERVICE.ja.md` — 日本語
+  - `WORK_OR_SERVICE.md` — 英語（内容に相違がある場合は英語版を正とする）
 
 ## リポジトリの構成
 
-- 正本は上記の Markdown 6ファイルである。
+- 正本は上記の Markdown 8ファイルである。
 - `tools/build_pages.py` が、Python の標準機能だけで GitHub Pages 用の
   HTML（`index.html`、`paper/index.html`、`paper/ja/index.html`、
   `building-well/index.html`、`building-well/ja/index.html`、
   `choosing-and-trusting/index.html`、
-  `choosing-and-trusting/ja/index.html`）を
+  `choosing-and-trusting/ja/index.html`、
+  `work-or-service/index.html`、`work-or-service/ja/index.html`）を
   生成する。原稿を直したら再実行すること。

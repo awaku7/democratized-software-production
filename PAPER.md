@@ -6,6 +6,7 @@
 - This is the English text. A Japanese version is available as `PAPER.ja.md`; in case of divergence, this English text prevails. Japanese version: [https://awaku7.github.io/democratized-software-production/paper/ja/](https://awaku7.github.io/democratized-software-production/paper/ja/)
 - Companion essay: "What New Builders Need to Build Well" (the second essay) [https://awaku7.github.io/democratized-software-production/building-well/](https://awaku7.github.io/democratized-software-production/building-well/) — this paper treats the side of systems and organizations; the companion treats the side of the people who build.
 - A third essay, "Choosing and Trusting Software When Everyone Can Build," treats the side of users and society: [https://awaku7.github.io/democratized-software-production/choosing-and-trusting/](https://awaku7.github.io/democratized-software-production/choosing-and-trusting/)
+- A fourth essay, "A Work Is Not a Service," treats the act of publishing and its responsibility: [https://awaku7.github.io/democratized-software-production/work-or-service/](https://awaku7.github.io/democratized-software-production/work-or-service/)
 
 ## Abstract
 

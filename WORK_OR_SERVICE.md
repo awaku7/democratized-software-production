@@ -46,6 +46,8 @@ Users can adjust their expectations by the name. Authors need carry only the res
 
 An honest name also builds trust. Writing "this is a prototype; it is not known when it will end" gives up the appearance of size, and is close to what the third essay called evidence that costs money, time, or effort. Not hiding becomes a ground.
 
+Forms for showing the stage already exist. Early-access labels in game stores and beta markings do exactly this, and people still come to things named as unfinished.
+
 ## 5. Whoever names it a service has questions to answer
 
 Whoever takes the name of a service should, at publication, have answers to the following. This is not an audit. It is self-declaration and display.
@@ -55,10 +57,27 @@ Whoever takes the name of a service should, at publication, have answers to the 
 - How far was it tested? Only normal operations, or failure cases too?
 - Who answers for it? Where does one go when in trouble?
 - When it ends, what happens to the entrusted data? Can it be taken out?
+- Are the code and the history of its changes under the author's own control? If they live only inside a tool, can they be taken out?
+
+Here is a filled-in example, for a small posting service at the prototype stage.
+
+- Name: Prototype. Whether it continues will be decided by how it is used.
+- Data held: Email addresses and posted content only. No payment information.
+- Security: Keys are not written in the code; authority is kept to the minimum needed. Reports of holes go to the contact below.
+- Testing: Normal operations, unusual inputs, and mid-way failures were checked. Behavior under growth in use is unchecked.
+- Who answers, and where: The author. Contact at the bottom of this page.
+- When it ends: Notice one month ahead, and posted content can be taken out as files.
+- History: The code and the history of its changes are kept in the author's repository.
+
+This much writing is enough for the user's side to judge. No grand document is needed.
 
 Declarations can be lied about. But if a declaration is public and tied to reputation, the cost of lying rises. Not answering is itself information for the user's side.
 
+Declaration and display already operate at scale. Google Play's Data safety has, since 2022, required every app to declare what data it collects and how it protects it, and shows the answers on the store listing; accuracy is the developer's responsibility, and discrepancies bring enforcement. Even the placing of a contact has a standard: security.txt (RFC 9116), a file at a fixed location carrying a contact and an expiry, with only two required fields. Neither is an audit; both run on declaration and display.
+
 ## 6. What AI alone cannot yet do
+
+Before that, there is a more basic problem underneath: the code and the history of its changes. With tools that build in a browser and publish as-is, the code may live only inside the tool, and the author may hold no history of it. What breaks cannot be rolled back. What was changed cannot be traced. If the tool's service ends, everything disappears. Version control is the lowest layer of record-keeping, and security and testing stand on top of it. Without a history, there is nothing to verify and nothing to protect.
 
 Can security and testing simply be left to AI? At present, only half of it.
 
@@ -98,7 +117,7 @@ One more important point. Even in a service no longer used, the users' data rema
 
 For those who have already published, this essay offers not blame but a form of responsibility that can still be built. It can be repaired from the moment it is noticed.
 
-- **Check first** — The data being held, the authority being requested, where the keys are. The safety of current users comes first.
+- **Check first** — The data being held, the authority being requested, where the keys are. The safety of current users comes first. Move the code and the history of its changes out of the tool and under your own control as well.
 - **Match the name to the reality** — If it is really a prototype, rewrite it to say so. An honest correction reads to users as sincerity.
 - **Name who answers, and where to reach them** — So that trouble has a destination.
 - **Add tests and records** — Not everything at once; leave what has been verified, from where it was verified.
@@ -109,7 +128,7 @@ For those who have already published, this essay offers not blame but a form of 
 The AI and platforms that help with publishing can also do things.
 
 - Put the questions of Section 5 to the author, just before publication.
-- Check automatically where keys are kept and how wide authority runs.
+- Check automatically where keys are kept and how wide authority runs; mechanisms such as GitHub's secret scanning, which find embedded keys before publication and stop them, already operate.
 - Provide safe defaults, and report dangerous settings with their reasons.
 - Make the stage name (work, prototype, service) a choice in the form of publication.
 - Separate the AI that builds from the AI that verifies.
@@ -132,3 +151,4 @@ Not "do not publish," but "having published, bear it." Building that shape is th
 
 - Brooks, F. P. The Mythical Man-Month: Essays on Software Engineering. Addison-Wesley, 1975. ISBN [0-201-00650-2](https://openlibrary.org/isbn/0201006502) (The classic on the difficulty of continuing.)
 - Cunningham, W. "The WyCash Portfolio Management System". Addendum to the Proceedings of OOPSLA '92, pp. 29-30, 1992. doi:[10.1145/157709.157715](https://doi.org/10.1145/157709.157715) (An early treatment, under the metaphor of debt, of interest on what is put off; the structure of postponing protection and repair runs through this essay's "costs after publishing." Full text on the author's site: [https://c2.com/doc/oopsla92.html](https://c2.com/doc/oopsla92.html))
+- Foudil, E. and Shafranovich, Y. "A File Format to Aid in Security Vulnerability Disclosure". RFC 9116, IETF, April 2022. [https://www.rfc-editor.org/rfc/rfc9116](https://www.rfc-editor.org/rfc/rfc9116) (The security.txt standard: a contact and an expiry at a fixed location; only two fields, Contact and Expires, are required.)

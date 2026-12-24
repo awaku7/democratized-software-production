@@ -6,7 +6,8 @@ BUILDING_WELL.md / BUILDING_WELL.ja.md (the second essay),
 CHOOSING_TRUST.md / CHOOSING_TRUST.ja.md (the third essay), and
 WORK_OR_SERVICE.md / WORK_OR_SERVICE.ja.md (the fourth essay). This
 script converts them with a small standard-library-only Markdown
-subset (headings, paragraphs, lists, bold, inline code, links),
+subset (headings, paragraphs, lists, bold, inline code, links,
+images on their own line),
 writes the English pages at paper/index.html, building-well/index.html,
 choosing-and-trusting/index.html and work-or-service/index.html, the
 Japanese pages under each essay's ja/ directory, and a small landing
@@ -31,6 +32,7 @@ body {{ max-width: 44em; margin: 2em auto; padding: 0 1em;
        line-height: 1.7; font-family: sans-serif; }}
 h1 {{ font-size: 1.6em; }} h2 {{ font-size: 1.3em; margin-top: 1.6em; }}
 h3 {{ font-size: 1.1em; margin-top: 1.3em; }}
+img {{ max-width: 100%; height: auto; }}
 </style>
 </head>
 <body>
@@ -94,7 +96,7 @@ def inline(text: str) -> str:
     return text
 
 
-def convert(markdown_text: str) -> str:
+def convert(markdown_text: str, page_dir: str = "") -> str:
     out: list[str] = []
     paragraph: list[str] = []
     list_tag: str | None = None
@@ -115,7 +117,18 @@ def convert(markdown_text: str) -> str:
         heading = re.match(r"^(#{1,3}) (.+)$", line)
         bullet = re.match(r"^- (.+)$", line)
         numbered = re.match(r"^\d+\. (.+)$", line)
-        if heading:
+        image = re.match(r"^!\[([^\]]*)\]\(([^)]+)\)$", line)
+        if image:
+            flush_paragraph()
+            flush_list()
+            src = image.group(2)
+            if page_dir and src.startswith(page_dir + "/"):
+                src = src[len(page_dir) + 1:]
+            out.append(
+                f'<p><img src="{html.escape(src, quote=True)}" '
+                f'alt="{html.escape(image.group(1), quote=True)}"></p>'
+            )
+        elif heading:
             flush_paragraph()
             flush_list()
             level = len(heading.group(1))
@@ -144,7 +157,9 @@ def convert(markdown_text: str) -> str:
 
 def build(source: str, target: str, lang: str, title: str) -> None:
     text = (ROOT / source).read_text(encoding="utf-8")
-    page = PAGE.format(lang=lang, title=title, body=convert(text))
+    page = PAGE.format(
+        lang=lang, title=title, body=convert(text, target.rsplit("/", 1)[0])
+    )
     out = ROOT / target
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding="utf-8")

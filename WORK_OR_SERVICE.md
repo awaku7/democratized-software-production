@@ -42,6 +42,10 @@ The first response is to separate the stages of publication by name.
 - **Prototype** — A stage of being tried. "It is not known whether this can continue," written honestly.
 - **Service** — Published with the promise to continue.
 
+![The stages of naming](work-or-service/stages.svg)
+
+Figure: the stages of naming. The responsibility borne grows to the right.
+
 Users can adjust their expectations by the name. Authors need carry only the responsibility that matches the name they took. When in doubt, take the name one stage lower; raising it later is always possible.
 
 An honest name also builds trust. Writing "this is a prototype; it is not known when it will end" gives up the appearance of size, and is close to what the third essay called evidence that costs money, time, or effort. Forms for showing the stage already exist: early-access labels in game stores and beta markings do exactly this, and people still come to things named as unfinished.

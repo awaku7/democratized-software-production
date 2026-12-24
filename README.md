@@ -62,6 +62,8 @@ who already have.
 ## Repository layout
 
 - The eight Markdown files above are the canonical texts.
+- Figures: the Mermaid sources are in `diagrams/`; the SVG files
+  committed under `work-or-service/` are rendered from them.
 - `tools/build_pages.py` regenerates the GitHub Pages HTML
   (`index.html`, `paper/index.html`, `paper/ja/index.html`,
   `building-well/index.html`, `building-well/ja/index.html`,
@@ -110,6 +112,7 @@ AIによってソフトウェアを作れる人が広がる裏側で進む、構
 ## リポジトリの構成
 
 - 正本は上記の Markdown 8ファイルである。
+- 図の Mermaid 原稿は `diagrams/` にあり、`work-or-service/` 配下の SVG はそこから生成したものである。
 - `tools/build_pages.py` が、Python の標準機能だけで GitHub Pages 用の
   HTML（`index.html`、`paper/index.html`、`paper/ja/index.html`、
   `building-well/index.html`、`building-well/ja/index.html`、

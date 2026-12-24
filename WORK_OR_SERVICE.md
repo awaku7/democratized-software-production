@@ -44,9 +44,7 @@ The first response is to separate the stages of publication by name.
 
 Users can adjust their expectations by the name. Authors need carry only the responsibility that matches the name they took. When in doubt, take the name one stage lower; raising it later is always possible.
 
-An honest name also builds trust. Writing "this is a prototype; it is not known when it will end" gives up the appearance of size, and is close to what the third essay called evidence that costs money, time, or effort. Not hiding becomes a ground.
-
-Forms for showing the stage already exist. Early-access labels in game stores and beta markings do exactly this, and people still come to things named as unfinished.
+An honest name also builds trust. Writing "this is a prototype; it is not known when it will end" gives up the appearance of size, and is close to what the third essay called evidence that costs money, time, or effort. Forms for showing the stage already exist: early-access labels in game stores and beta markings do exactly this, and people still come to things named as unfinished.
 
 ## 5. Whoever names it a service has questions to answer
 
@@ -73,11 +71,11 @@ This much writing is enough for the user's side to judge. No grand document is n
 
 Declarations can be lied about. But if a declaration is public and tied to reputation, the cost of lying rises. Not answering is itself information for the user's side.
 
-Declaration and display already operate at scale. Google Play's Data safety has, since 2022, required every app to declare what data it collects and how it protects it, and shows the answers on the store listing; accuracy is the developer's responsibility, and discrepancies bring enforcement. Even the placing of a contact has a standard: security.txt (RFC 9116), a file at a fixed location carrying a contact and an expiry, with only two required fields. Neither is an audit; both run on declaration and display.
+Declaration and display already operate at scale. Google Play's Data safety has, since 2022, required every app to declare what data it collects and how it protects it, and shows the answers on the store listing; accuracy is the developer's responsibility, and discrepancies bring enforcement. Even the placing of a contact has a standard: security.txt (RFC 9116), a file at a fixed location carrying a contact and an expiry, with only two required fields.
 
 ## 6. What AI alone cannot yet do
 
-Before that, there is a more basic problem underneath: the code and the history of its changes. With tools that build in a browser and publish as-is, the code may live only inside the tool, and the author may hold no history of it. What breaks cannot be rolled back. What was changed cannot be traced. If the tool's service ends, everything disappears. Version control is the lowest layer of record-keeping, and security and testing stand on top of it. Without a history, there is nothing to verify and nothing to protect.
+Before that, there is a more basic problem underneath: the code and the history of its changes. With tools that build in a browser and publish as-is, the code may live only inside the tool, and the author may hold no history of it. Then what breaks cannot be rolled back, and if the tool's service ends, everything disappears. Version control is the lowest layer of record-keeping, and security and testing stand on top of it.
 
 Can security and testing simply be left to AI? At present, only half of it.
 
@@ -117,7 +115,7 @@ One more important point. Even in a service no longer used, the users' data rema
 
 For those who have already published, this essay offers not blame but a form of responsibility that can still be built. It can be repaired from the moment it is noticed.
 
-- **Check first** — The data being held, the authority being requested, where the keys are. The safety of current users comes first. Move the code and the history of its changes out of the tool and under your own control as well.
+- **Check first** — The data being held, the authority being requested, where the keys are. The safety of current users comes first. Move the code and its history under your own control as well.
 - **Match the name to the reality** — If it is really a prototype, rewrite it to say so. An honest correction reads to users as sincerity.
 - **Name who answers, and where to reach them** — So that trouble has a destination.
 - **Add tests and records** — Not everything at once; leave what has been verified, from where it was verified.
@@ -143,7 +141,7 @@ The responses in this essay are not compulsion. Under compulsion, people publish
 
 A work is not a service. A work may be made and be done; a service is a promise to its users. Now that the costs of building and of publishing have fallen, what is scarce is not the momentum to release, but a form of responsibility that matches the name taken.
 
-Separate the names. Whoever names it a service, answer the questions. Whoever has already published, check, correct, and if it cannot continue, end it properly. And do not look away from the reasons things go unused.
+Separate the names. Whoever names it a service, answer the questions. Whoever has already published, check, correct, and if it cannot continue, end it properly.
 
 Not "do not publish," but "having published, bear it." Building that shape is the condition for the freedom to build to last.
 

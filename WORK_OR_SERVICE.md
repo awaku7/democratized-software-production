@@ -73,7 +73,7 @@ Here is a filled-in example, for a small posting service at the prototype stage.
 - History: The code and the history of its changes are kept in the author's repository.
 - Publication: The code is placed in a public repository (no secrets included).
 
-This much writing is enough for the user's side to judge. No grand document is needed. If the code itself is public as well, third-party eyes can enter, and if the author cannot continue, someone else can take over.
+This much writing is enough for the user's side to judge. No grand document is needed. If the code itself is public as well, third-party eyes can enter, and if the author cannot continue, someone else can take over. What can be rebuilt cheaply is no longer worth hiding; what keeps the value of being kept is the other side — keys, data, and time spent continuing.
 
 Declarations can be lied about. But if a declaration is public and tied to reputation, the cost of lying rises. Not answering is itself information for the user's side.
 

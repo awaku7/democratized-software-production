@@ -81,9 +81,9 @@ Declaration and display already operate at scale. [Google Play's Data safety](ht
 
 ## 6. What AI alone cannot yet do
 
-The mainstream way of building now uses an agent that runs on one's own machine, such as Claude Code. Even amateurs use the same agents as professionals, and the code and its history stay at hand. History-keeping, testing, and key checks can all be done by the agent, if asked. The gap in building tools has nearly closed.
+The mainstream way of building now uses an agent that runs on one's own machine, such as Claude Code. Even amateurs use the same agents as professionals, and the code stays at hand. History-keeping, testing, and key checks can all be done by the agent, if asked. The gap in building tools has nearly closed.
 
-Mechanisms that build inside a browser and publish as-is still remain. There the code lives only inside them, and the author may hold no history of its changes. What breaks cannot be rolled back, and if the mechanism's service ends, everything disappears. Version control is the lowest layer of record-keeping, and security and testing stand on top of it.
+But having the code at hand and keeping a history of its changes are different things. Unless it is asked to keep the work in a repository, the folder's contents simply keep being rewritten, and when something breaks there is no earlier state to return to. Version control is the lowest layer of record-keeping, and security and testing stand on top of it.
 
 Yet the problem remains; only its shape has changed. What remains is not inability, but not asking, and being unable to judge. An agent does quickly what it is asked. If it is never asked what to protect and how far to verify, those parts stay blank all the way to publication. Publication and accidents both happen at agent speed; publishing with a key still inside only gets faster.
 
